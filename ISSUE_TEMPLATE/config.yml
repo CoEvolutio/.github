@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: `🚀 Start here / 从这里开始`
+    url: https://coevolutio.github.io/#/join
+    about: Three concrete ways to take part — read a note, reproduce an experiment, or ask a question.
+  - name: `🌐 Website / 官网`
+    url: https://coevolutio.github.io
+    about: The organization site and documentation centre.
