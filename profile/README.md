@@ -92,13 +92,7 @@ Vue 3 + Vite 静态站点，自动收集 Markdown 笔记，含完整阅读页与
 
 <div align="center">
 
-```text
-        AI 增强人类
-   AI ──────────────────► HUMAN
-   ▲                       │
-   │                       │ 人类反向升级 AI
-   └───────────────────────┘
-```
+<img src="./assets/loop.png" alt="AI 增强人类，人类反向升级 AI —— 一个双向循环" width="100%">
 
 </div>
 
@@ -150,9 +144,11 @@ Vue 3 + Vite 静态站点，自动收集 Markdown 笔记，含完整阅读页与
 
 不用先成为专家，先做一件具体的事。下面三步，任选一个开始。
 
-**① READ / 读** — 从一篇现场笔记开始，看看正在做什么、怎么想。
-**② REPRODUCE / 跑** — 从 `evo-gpu` 或 `qemu-camp-GPGPU` 里选一个，按 README 跑一次。跑不通也是一种反馈。
-**③ ASK / 问** — 在 Issues 里写清环境、目标和报错。下一个人也会用到这条记录。
+| | | |
+|---|---|---|
+| **① READ / 读** | 从一篇现场笔记开始 | 看看正在做什么、怎么想 |
+| **② REPRODUCE / 跑** | 复现一个真实实验 | 从 `evo-gpu` 或 `qemu-camp-GPGPU` 里选一个，按 README 跑一次。跑不通也是一种反馈 |
+| **③ ASK / 问** | 把卡住的地方留下来 | 在 Issues 里写清环境、目标和报错。下一个人也会用到这条记录 |
 
 **NO APPLICATION · NO WAITLIST · OPEN PROCESS**
 
